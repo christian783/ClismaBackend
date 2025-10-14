@@ -14,7 +14,6 @@ application-local.properties
 *.ipr
 
 ## VS Code
-.vscode/
 
 ## STS
 .apt_generated
@@ -25,7 +24,6 @@ application-local.properties
 .springBeans
 .sts4-cache
 .dockerignore
-.env
 
 ## NetBeans
 /nbproject/private/
@@ -36,3 +34,5 @@ application-local.properties
 build/
 !**/src/main/**/build/
 !**/src/test/**/build/
+config.bat
+node_modules
